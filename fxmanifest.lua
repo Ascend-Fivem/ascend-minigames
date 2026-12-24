@@ -6,6 +6,7 @@ description 'Various minigames that can be used for players to complete'
 version '1.0.0'
 
 client_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'client/*.lua'
 }
 
@@ -18,3 +19,5 @@ files {
     'html/sounds/*.ogg',
     'html/images/*.png',
 }
+
+provide 'qb-minigames'
